@@ -11,6 +11,34 @@
 		915FEDB62E324245009F09F2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDB52E324245009F09F2 /* ContentView.swift */; };
 		915FEDB82E324248009F09F2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 915FEDB72E324248009F09F2 /* Assets.xcassets */; };
 		915FEDBB2E324248009F09F2 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 915FEDBA2E324248009F09F2 /* Preview Assets.xcassets */; };
+		915FEDC72E324770009F09F2 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDC62E324770009F09F2 /* User.swift */; };
+		915FEDC92E324790009F09F2 /* Story.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDC82E324790009F09F2 /* Story.swift */; };
+		915FEDCB2E324865009F09F2 /* StoryState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDCA2E324865009F09F2 /* StoryState.swift */; };
+		915FEDCD2E324887009F09F2 /* UserWithStories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDCC2E324887009F09F2 /* UserWithStories.swift */; };
+		915FEDD22E324A59009F09F2 /* users.json in Resources */ = {isa = PBXBuildFile; fileRef = 915FEDD12E324A59009F09F2 /* users.json */; };
+		915FEDD52E324B43009F09F2 /* StoryPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDD42E324B43009F09F2 /* StoryPersistence.swift */; };
+		915FEDD92E324C33009F09F2 /* UserDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDD82E324C33009F09F2 /* UserDTO.swift */; };
+		915FEDDC2E324E37009F09F2 /* UserMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDDB2E324E37009F09F2 /* UserMapper.swift */; };
+		915FEDDF2E324F56009F09F2 /* StoryStateRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDDE2E324F56009F09F2 /* StoryStateRecord.swift */; };
+		915FEDE12E324F93009F09F2 /* UserDefaultsStoryPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDE02E324F93009F09F2 /* UserDefaultsStoryPersistence.swift */; };
+		915FEDE42E325241009F09F2 /* StoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDE32E325241009F09F2 /* StoryRepository.swift */; };
+		915FEDE62E325275009F09F2 /* DefaultStoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDE52E325275009F09F2 /* DefaultStoryRepository.swift */; };
+		915FEDEA2E325327009F09F2 /* UserPagesWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDE92E325327009F09F2 /* UserPagesWrapper.swift */; };
+		915FEDEC2E32535A009F09F2 /* UserPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDEB2E32535A009F09F2 /* UserPage.swift */; };
+		915FEDEF2E3253DD009F09F2 /* RepositoryError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDEE2E3253DD009F09F2 /* RepositoryError.swift */; };
+		915FEDF22E3255CC009F09F2 /* MockStoryGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDF12E3255CC009F09F2 /* MockStoryGenerator.swift */; };
+		915FEDF72E325854009F09F2 /* MarkStorySeenInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDF62E325854009F09F2 /* MarkStorySeenInteractor.swift */; };
+		915FEDF92E32587C009F09F2 /* ToggleLikeInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDF82E32587C009F09F2 /* ToggleLikeInteractor.swift */; };
+		915FEDFF2E325A7E009F09F2 /* StoryListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEDFE2E325A7E009F09F2 /* StoryListViewModel.swift */; };
+		915FEE012E325DB5009F09F2 /* PaginatedStoriesInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE002E325DB5009F09F2 /* PaginatedStoriesInteractor.swift */; };
+		915FEE042E3260EA009F09F2 /* PaginatedStoriesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE032E3260EA009F09F2 /* PaginatedStoriesProvider.swift */; };
+		915FEE0A2E326276009F09F2 /* StoryAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE092E326276009F09F2 /* StoryAvatarView.swift */; };
+		915FEE0C2E326292009F09F2 /* StoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE0B2E326292009F09F2 /* StoryListView.swift */; };
+		915FEE0E2E3263DE009F09F2 /* MockStoryPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE0D2E3263DE009F09F2 /* MockStoryPersistence.swift */; };
+		915FEE102E3263F7009F09F2 /* MockPaginatedStories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE0F2E3263F7009F09F2 /* MockPaginatedStories.swift */; };
+		915FEE122E3265F4009F09F2 /* StorySeenIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE112E3265F4009F09F2 /* StorySeenIndicator.swift */; };
+		915FEE152E326E33009F09F2 /* StoryDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE142E326E33009F09F2 /* StoryDetailViewModel.swift */; };
+		915FEE182E326F77009F09F2 /* StoryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915FEE172E326F77009F09F2 /* StoryDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +47,34 @@
 		915FEDB52E324245009F09F2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		915FEDB72E324248009F09F2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		915FEDBA2E324248009F09F2 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		915FEDC62E324770009F09F2 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		915FEDC82E324790009F09F2 /* Story.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Story.swift; sourceTree = "<group>"; };
+		915FEDCA2E324865009F09F2 /* StoryState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryState.swift; sourceTree = "<group>"; };
+		915FEDCC2E324887009F09F2 /* UserWithStories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserWithStories.swift; sourceTree = "<group>"; };
+		915FEDD12E324A59009F09F2 /* users.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = users.json; sourceTree = "<group>"; };
+		915FEDD42E324B43009F09F2 /* StoryPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryPersistence.swift; sourceTree = "<group>"; };
+		915FEDD82E324C33009F09F2 /* UserDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDTO.swift; sourceTree = "<group>"; };
+		915FEDDB2E324E37009F09F2 /* UserMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserMapper.swift; sourceTree = "<group>"; };
+		915FEDDE2E324F56009F09F2 /* StoryStateRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryStateRecord.swift; sourceTree = "<group>"; };
+		915FEDE02E324F93009F09F2 /* UserDefaultsStoryPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsStoryPersistence.swift; sourceTree = "<group>"; };
+		915FEDE32E325241009F09F2 /* StoryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryRepository.swift; sourceTree = "<group>"; };
+		915FEDE52E325275009F09F2 /* DefaultStoryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultStoryRepository.swift; sourceTree = "<group>"; };
+		915FEDE92E325327009F09F2 /* UserPagesWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPagesWrapper.swift; sourceTree = "<group>"; };
+		915FEDEB2E32535A009F09F2 /* UserPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPage.swift; sourceTree = "<group>"; };
+		915FEDEE2E3253DD009F09F2 /* RepositoryError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryError.swift; sourceTree = "<group>"; };
+		915FEDF12E3255CC009F09F2 /* MockStoryGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockStoryGenerator.swift; sourceTree = "<group>"; };
+		915FEDF62E325854009F09F2 /* MarkStorySeenInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkStorySeenInteractor.swift; sourceTree = "<group>"; };
+		915FEDF82E32587C009F09F2 /* ToggleLikeInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleLikeInteractor.swift; sourceTree = "<group>"; };
+		915FEDFE2E325A7E009F09F2 /* StoryListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryListViewModel.swift; sourceTree = "<group>"; };
+		915FEE002E325DB5009F09F2 /* PaginatedStoriesInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaginatedStoriesInteractor.swift; sourceTree = "<group>"; };
+		915FEE032E3260EA009F09F2 /* PaginatedStoriesProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaginatedStoriesProvider.swift; sourceTree = "<group>"; };
+		915FEE092E326276009F09F2 /* StoryAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryAvatarView.swift; sourceTree = "<group>"; };
+		915FEE0B2E326292009F09F2 /* StoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryListView.swift; sourceTree = "<group>"; };
+		915FEE0D2E3263DE009F09F2 /* MockStoryPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockStoryPersistence.swift; sourceTree = "<group>"; };
+		915FEE0F2E3263F7009F09F2 /* MockPaginatedStories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPaginatedStories.swift; sourceTree = "<group>"; };
+		915FEE112E3265F4009F09F2 /* StorySeenIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorySeenIndicator.swift; sourceTree = "<group>"; };
+		915FEE142E326E33009F09F2 /* StoryDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryDetailViewModel.swift; sourceTree = "<group>"; };
+		915FEE172E326F77009F09F2 /* StoryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,7 +107,12 @@
 		915FEDB22E324245009F09F2 /* Stories */ = {
 			isa = PBXGroup;
 			children = (
-				915FEDB32E324245009F09F2 /* StoriesApp.swift */,
+				915FEDF32E3257C7009F09F2 /* Interactors */,
+				915FEDD62E324C16009F09F2 /* Data */,
+				915FEDCE2E324A11009F09F2 /* Shared */,
+				915FEDC32E3242EF009F09F2 /* Features */,
+				915FEDC22E3242E8009F09F2 /* Core */,
+				915FEDC12E3242DD009F09F2 /* App */,
 				915FEDB52E324245009F09F2 /* ContentView.swift */,
 				915FEDB72E324248009F09F2 /* Assets.xcassets */,
 				915FEDB92E324248009F09F2 /* Preview Content */,
@@ -65,6 +126,221 @@
 				915FEDBA2E324248009F09F2 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		915FEDC12E3242DD009F09F2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDB32E324245009F09F2 /* StoriesApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		915FEDC22E3242E8009F09F2 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDD32E324B2B009F09F2 /* Protocols */,
+				915FEDC52E324731009F09F2 /* Models */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		915FEDC32E3242EF009F09F2 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDFC2E3258C4009F09F2 /* StoryDetail */,
+				915FEDFB2E3258B9009F09F2 /* Stories */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		915FEDC52E324731009F09F2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDED2E3253C9009F09F2 /* Errors */,
+				915FEDC62E324770009F09F2 /* User.swift */,
+				915FEDC82E324790009F09F2 /* Story.swift */,
+				915FEDCA2E324865009F09F2 /* StoryState.swift */,
+				915FEDCC2E324887009F09F2 /* UserWithStories.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		915FEDCE2E324A11009F09F2 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDCF2E324A25009F09F2 /* Resources */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		915FEDCF2E324A25009F09F2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDD02E324A31009F09F2 /* MockData */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		915FEDD02E324A31009F09F2 /* MockData */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDD12E324A59009F09F2 /* users.json */,
+				915FEDF12E3255CC009F09F2 /* MockStoryGenerator.swift */,
+				915FEE0D2E3263DE009F09F2 /* MockStoryPersistence.swift */,
+				915FEE0F2E3263F7009F09F2 /* MockPaginatedStories.swift */,
+			);
+			path = MockData;
+			sourceTree = "<group>";
+		};
+		915FEDD32E324B2B009F09F2 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDD42E324B43009F09F2 /* StoryPersistence.swift */,
+				915FEDE32E325241009F09F2 /* StoryRepository.swift */,
+				915FEE032E3260EA009F09F2 /* PaginatedStoriesProvider.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		915FEDD62E324C16009F09F2 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDE22E32520B009F09F2 /* Repositories */,
+				915FEDDD2E324F35009F09F2 /* Persistence */,
+				915FEDD72E324C1C009F09F2 /* DTOs */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		915FEDD72E324C1C009F09F2 /* DTOs */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDE82E32530D009F09F2 /* HelperModels */,
+				915FEDDA2E324E1F009F09F2 /* Mappers */,
+				915FEDD82E324C33009F09F2 /* UserDTO.swift */,
+			);
+			path = DTOs;
+			sourceTree = "<group>";
+		};
+		915FEDDA2E324E1F009F09F2 /* Mappers */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDDB2E324E37009F09F2 /* UserMapper.swift */,
+			);
+			path = Mappers;
+			sourceTree = "<group>";
+		};
+		915FEDDD2E324F35009F09F2 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDDE2E324F56009F09F2 /* StoryStateRecord.swift */,
+				915FEDE02E324F93009F09F2 /* UserDefaultsStoryPersistence.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		915FEDE22E32520B009F09F2 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDE52E325275009F09F2 /* DefaultStoryRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		915FEDE82E32530D009F09F2 /* HelperModels */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDE92E325327009F09F2 /* UserPagesWrapper.swift */,
+				915FEDEB2E32535A009F09F2 /* UserPage.swift */,
+			);
+			path = HelperModels;
+			sourceTree = "<group>";
+		};
+		915FEDED2E3253C9009F09F2 /* Errors */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDEE2E3253DD009F09F2 /* RepositoryError.swift */,
+			);
+			path = Errors;
+			sourceTree = "<group>";
+		};
+		915FEDF32E3257C7009F09F2 /* Interactors */ = {
+			isa = PBXGroup;
+			children = (
+				915FEE022E326082009F09F2 /* New Group */,
+				915FEDF62E325854009F09F2 /* MarkStorySeenInteractor.swift */,
+				915FEDF82E32587C009F09F2 /* ToggleLikeInteractor.swift */,
+				915FEE002E325DB5009F09F2 /* PaginatedStoriesInteractor.swift */,
+			);
+			path = Interactors;
+			sourceTree = "<group>";
+		};
+		915FEDFB2E3258B9009F09F2 /* Stories */ = {
+			isa = PBXGroup;
+			children = (
+				915FEE052E32620A009F09F2 /* View */,
+				915FEDFD2E325927009F09F2 /* ViewModel */,
+			);
+			path = Stories;
+			sourceTree = "<group>";
+		};
+		915FEDFC2E3258C4009F09F2 /* StoryDetail */ = {
+			isa = PBXGroup;
+			children = (
+				915FEE162E326EE1009F09F2 /* View */,
+				915FEE132E326E1E009F09F2 /* ViewModel */,
+			);
+			path = StoryDetail;
+			sourceTree = "<group>";
+		};
+		915FEDFD2E325927009F09F2 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				915FEDFE2E325A7E009F09F2 /* StoryListViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		915FEE022E326082009F09F2 /* New Group */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "New Group";
+			sourceTree = "<group>";
+		};
+		915FEE052E32620A009F09F2 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				915FEE082E326253009F09F2 /* Components */,
+				915FEE0B2E326292009F09F2 /* StoryListView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		915FEE082E326253009F09F2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				915FEE092E326276009F09F2 /* StoryAvatarView.swift */,
+				915FEE112E3265F4009F09F2 /* StorySeenIndicator.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		915FEE132E326E1E009F09F2 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				915FEE142E326E33009F09F2 /* StoryDetailViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		915FEE162E326EE1009F09F2 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				915FEE172E326F77009F09F2 /* StoryDetailView.swift */,
+			);
+			path = View;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +401,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				915FEDD22E324A59009F09F2 /* users.json in Resources */,
 				915FEDBB2E324248009F09F2 /* Preview Assets.xcassets in Resources */,
 				915FEDB82E324248009F09F2 /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +414,35 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				915FEDE12E324F93009F09F2 /* UserDefaultsStoryPersistence.swift in Sources */,
+				915FEDEA2E325327009F09F2 /* UserPagesWrapper.swift in Sources */,
+				915FEDDF2E324F56009F09F2 /* StoryStateRecord.swift in Sources */,
+				915FEE0E2E3263DE009F09F2 /* MockStoryPersistence.swift in Sources */,
+				915FEE0A2E326276009F09F2 /* StoryAvatarView.swift in Sources */,
+				915FEE182E326F77009F09F2 /* StoryDetailView.swift in Sources */,
+				915FEDDC2E324E37009F09F2 /* UserMapper.swift in Sources */,
 				915FEDB62E324245009F09F2 /* ContentView.swift in Sources */,
 				915FEDB42E324245009F09F2 /* StoriesApp.swift in Sources */,
+				915FEDF72E325854009F09F2 /* MarkStorySeenInteractor.swift in Sources */,
+				915FEDE42E325241009F09F2 /* StoryRepository.swift in Sources */,
+				915FEDC72E324770009F09F2 /* User.swift in Sources */,
+				915FEDD52E324B43009F09F2 /* StoryPersistence.swift in Sources */,
+				915FEDE62E325275009F09F2 /* DefaultStoryRepository.swift in Sources */,
+				915FEDEF2E3253DD009F09F2 /* RepositoryError.swift in Sources */,
+				915FEE042E3260EA009F09F2 /* PaginatedStoriesProvider.swift in Sources */,
+				915FEE102E3263F7009F09F2 /* MockPaginatedStories.swift in Sources */,
+				915FEE122E3265F4009F09F2 /* StorySeenIndicator.swift in Sources */,
+				915FEE152E326E33009F09F2 /* StoryDetailViewModel.swift in Sources */,
+				915FEE0C2E326292009F09F2 /* StoryListView.swift in Sources */,
+				915FEDF22E3255CC009F09F2 /* MockStoryGenerator.swift in Sources */,
+				915FEDC92E324790009F09F2 /* Story.swift in Sources */,
+				915FEDCD2E324887009F09F2 /* UserWithStories.swift in Sources */,
+				915FEDF92E32587C009F09F2 /* ToggleLikeInteractor.swift in Sources */,
+				915FEE012E325DB5009F09F2 /* PaginatedStoriesInteractor.swift in Sources */,
+				915FEDD92E324C33009F09F2 /* UserDTO.swift in Sources */,
+				915FEDCB2E324865009F09F2 /* StoryState.swift in Sources */,
+				915FEDFF2E325A7E009F09F2 /* StoryListViewModel.swift in Sources */,
+				915FEDEC2E32535A009F09F2 /* UserPage.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
